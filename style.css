@@ -1,0 +1,89 @@
+h1 {
+    color: purple;
+    text-align: center;
+    /* Text alignment can be set to left, right, center and justify. */
+    /* The justify alignment spreads the text out so that every line of the text has the same width. */
+}
+
+#header1 {
+    color: green;
+}
+
+#latest {
+    color: red;
+}
+
+.navigation {
+    margin: 2px;
+    color: blue;
+    background-color: gray;
+}
+
+p.introduction { 
+    margin: 2px;
+  }
+
+#blog div h1{
+    color: rgb(57, 57, 221);
+}
+/* The CSS rule will select all h1 elements that are contained 
+within the element with the ID blog. 
+The CSS rule will not apply to the h1 element containing the text Archives. */
+
+#blog > h1 {
+    color:  hsl(0, 70%, 18%);
+
+}
+/* This will select the element with the ID blog (the parent), 
+then it will select all h1 elements that are contained directly in that element (the children). 
+The structure of the child selector is a CSS selector followed by the child combinator symbol > followed by another CSS selector. */
+
+
+/* :hover Pseudo-Class
+A special keyword called a pseudo-class allows developers to select elements based on their state. 
+Don't worry too much about what that means right now. For now, 
+let's look at how the hover pseudo-class allows you to style an element when the mouse cursor hovers over the element.
+
+The simplest example of this is changing the color of a hyperlink when it is hovered over. 
+To do this, you add the :hover pseudo-class to the end of the selector. 
+In the following example, adding :hover  to the a element will change the color of the hyperlink to orange when it is hovered over. */
+
+a:hover {
+    color: fuchsia;
+  }
+
+#blog p:hover{
+    color: fuchsia;
+}
+
+p {
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    text-transform: capitalize;
+    text-decoration: underline red solid 5px;
+}
+/* p { 
+    text-decoration-line: underline;
+    text-decoration-color: red;
+    text-decoration-style: solid;
+    text-decoration-thickness: 5px;
+  } */
+
+
+  #middle {
+    display: block;
+    /* display: inline; */
+  }
+
+  .parent {
+    text-align: center;
+    border: 4px solid yellow;
+  }
+
+  .child {
+    width: 50%;
+    padding: 20px;
+    border: 4px solid green;
+    /* margin: auto; */
+    /* float: right; */
+  }
