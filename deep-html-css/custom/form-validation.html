@@ -22,6 +22,10 @@
             <input type="email" id="user_email" name="user_email" required minlength="3" maxlength="16"> 
         </div>
         <div>
+            <label for="phone">Telefono</label><br>
+            <input type="tel" id="phone" name="phone" pattern="^(?:0|\+?569)(?:\d\s?){8}$" > 
+        </div>
+        <div>
             <label for="user_birthday">Fecha de nacimiento</label><br>
             <input type="date" id="user_birthday" name="user_birthday"> 
         </div>
@@ -29,7 +33,46 @@
             <label for="user_password">Password</label><br>
             <input type="password" id="user_password" name="user_password" required minlength="3" maxlength="16"> 
         </div>
+
+        <fieldset id="size">
+            <legend>Tamaño</legend>
+            <label><input type="radio" id="small" name="size" value="small" checked> Pequeña</label>
+            <label><input type="radio" id="medium" name="size" value="medium"> Mediana</label>
+            <label><input type="radio" id="large" name="size" value="large"> Grande</label>
+        </fieldset>
+        <fieldset id="location">
+            <legend>Ubicación</legend>
+            <input type="checkbox" id="location" name="location" value="location" checked> Ubicación
+        </fieldset>
         <button type="submit">Enviar</button>
     </form>
+
+    <h1>Book a table</h1>
+    <form method="POST">
+        <div>
+            <label for="booking_date">Booking date</label><br>
+            <input type="date" id="booking_date" name="booking_date">
+        </div>
+        <div>
+            <label for="booking_time">Booking time</label><br>
+            <input type="time" id="booking_time" name="booking_time">
+        </div>
+        <div>
+            <label for="number_of_people">Number of people</label><br>
+            <input type="range" id="number_of_people" name="number_of_people" min="1" max="10" value="4" oninput="this.nextElementSibling.value = this.value">
+            <output>4</output>
+        </div>
+        <div>
+            <label for="booking_location">Booking location</label><br>
+            <input type="location" id="booking_location" name="booking_location" value="location" list="locations">
+            <datalist id="locations">
+                <option value="location1">
+                <option value="location2">
+                <option value="location3">
+            </datalist>
+        </div>
+        <button type="submit">Book a table</button>
+    </form>
+
 </body>
 </html>
